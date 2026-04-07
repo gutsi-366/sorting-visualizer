@@ -1,0 +1,6 @@
+.vs/ 
+x64/ 
+*.exe 
+*.pdb 
+*.ilk 
+Sorting*.afb62786/ 
